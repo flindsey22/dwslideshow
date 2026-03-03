@@ -1,0 +1,27 @@
+@charset "utf-8";
+h1 {
+    color: #FFA063;
+    font-family: "Spicy Rice", serif;
+    font-weight: 400;
+    font-style: normal;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+footer {
+    text-align: center;
+    color: #D98B52;
+    font-family: verdana;
+}
+
+body{
+	background-color:antiquewhite
+}
+.info {
+    padding: 10px;
+    margin: auto;
+    font-size: 18px;
+    width: 50%;
+    font-family: verdana;
+    color: #57331A;
+}
